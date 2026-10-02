@@ -1,0 +1,17 @@
+# Project Wiki
+
+Welcome to the Wiki of Artista.
+
+This Wiki documents the processes, conventions, decisions, and other
+important information shared by the project team.
+
+## Contents
+
+- [Team & Roles](https://github.com/cs311-artista/artista/wiki/Team-&-Roles)
+- [Development Process](https://github.com/cs311-artista/artista/wiki/Development-Process)
+- [Communication](https://github.com/cs311-artista/artista/wiki/Communication)
+- [Meeting Minutes](https://github.com/cs311-artista/artista/wiki/Meeting-Minutes)
+
+
+This Wiki is updated whenever the team makes an important decision
+that should be shared with all team members.
