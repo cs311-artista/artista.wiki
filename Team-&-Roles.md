@@ -23,7 +23,7 @@ The team agreed to rotate these roles between members in a round-robin fashion, 
 Sprint | Scrum Master | Product Owner
 -- | -- | --
 Sprint 1 | Felix Burchardt | Kaio Freitas Pereira Nascimento
-Sprint 2 | TBD | TBD
+Sprint 2 | Patrick McDaniel | Timothee Guitard
 Sprint 3 | TBD | TBD
 Sprint 4 | TBD | TBD
 ... | ... | ...
