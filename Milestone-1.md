@@ -22,7 +22,7 @@ The reasoning behind the design is on the [Application Architectural Design](htt
 
 ## APK build
 
-The M1 APK was built by this workflow run : [artista-21.apk]
+The M1 APK was built by this workflow run : [artista-21.apk](https://github.com/cs311-artista/artista/releases/download/build-21/artista-21.apk)
 
 [<run name>](<link to the GitHub Actions run>)
 
