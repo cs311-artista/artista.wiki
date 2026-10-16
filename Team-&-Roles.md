@@ -25,7 +25,9 @@ Sprint | Scrum Master | Product Owner
 Sprint 1 | Felix Burchardt | Kaio Freitas Pereira Nascimento
 Sprint 2 | Patrick McDaniel | Timothee Guitard
 Sprint 3 | Alex Estella | Felix Burchardt
-Sprint 4 | TBD | TBD
-... | ... | ...
+Sprint 4 | Maksim Romanov | Patrick McDaniel
+Sprint 5 | Timothy Byron-exarcos | Alex Estella
+Sprint 6 | Kaio Freitas Pereira Nascimento | Maksim Romanov
+Sprint 7 | Timothée Guitard | Timothy Byron-exarcos
 
 The role assignments should be updated at the beginning of each Sprint.
