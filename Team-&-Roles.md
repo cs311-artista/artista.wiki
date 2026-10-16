@@ -24,7 +24,7 @@ Sprint | Scrum Master | Product Owner
 -- | -- | --
 Sprint 1 | Felix Burchardt | Kaio Freitas Pereira Nascimento
 Sprint 2 | Patrick McDaniel | Timothee Guitard
-Sprint 3 | TBD | TBD
+Sprint 3 | Alex Estella | Felix Burchardt
 Sprint 4 | TBD | TBD
 ... | ... | ...
 
