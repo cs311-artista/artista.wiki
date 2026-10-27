@@ -20,7 +20,7 @@ Each task should be developed on its own branch rather than directly on the main
 
 Format:
 ```
-<type>-<short-description>
+<type>/<short-description>
 ```
 
 - `<type>` uses the same types as our commit messages (see below), e.g. `feat`, `fix`, `refactor`, `test`, `docs`, `ci`, `chore`.
@@ -30,11 +30,11 @@ Format:
 
 Examples:
 ```
-feat-login-screen
-fix-location-permission-crash
-refactor-repository-layer
-test-ci-setup
-docs-update-readme
+feat/login-screen
+fix/location-permission-crash
+refactor/repository-layer
+test/ci-setup
+docs/update-readme
 ```
 
 ## Commits
