@@ -13,6 +13,7 @@ important information shared by the project team.
 - [Meeting Minutes](https://github.com/cs311-artista/artista/wiki/Meeting-Minutes)
 - [Application Architectural Design](https://github.com/cs311-artista/artista/wiki/Application-Architectural-Design)
 - [Milestone 1](https://github.com/cs311-artista/artista/wiki/Milestone-1)
+- [Milestone 2](https://github.com/cs311-artista/artista/wiki/Milestone-2)
 
 
 This Wiki is updated whenever the team makes an important decision
