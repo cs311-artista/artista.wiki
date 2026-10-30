@@ -3,6 +3,7 @@
 This page gathers the M2 deliverables that are documented in the wiki. The rest is in the [repository](https://github.com/cs311-artista/artista).
 
 - [Design](#design): wireframes, mockup and user flow
+- [Architecture](#architecture): architecture diagram
 - [APK build](#apk-build): workflow run that built the APK
 
 ## Design
@@ -10,6 +11,8 @@ This page gathers the M2 deliverables that are documented in the wiki. The rest 
 Our Figma file holds the wireframes, the mockup and the user flow between screens.
 
 [Figma](<link to the Figma version>) **< ADD HERE**
+
+## Architecture
 
 ## APK build
 
