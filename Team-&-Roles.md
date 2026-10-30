@@ -32,11 +32,11 @@ Sprint 7 | Timothée Guitard | Timothy Byron-exarcos
 
 The role assignments should be updated at the beginning of each Sprint.
 
-## Review distribution
+# Review distribution
 
 In order to make sure that reviews are done in a timely manner, each developer receives an assigned reviewer for his/her PRs each week. Those roles are updated for each sprint, in order for every developer to get varied feedback on their work.
 
-### Who reviews whom?
+## Who reviews whom?
 
 | Reviewer | Developer |
 |--|--|
