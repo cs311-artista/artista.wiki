@@ -31,3 +31,20 @@ Sprint 6 | Kaio Freitas Pereira Nascimento | Maksim Romanov
 Sprint 7 | Timothée Guitard | Timothy Byron-exarcos
 
 The role assignments should be updated at the beginning of each Sprint.
+
+## Review distribution
+
+In order to make sure that reviews are done in a timely manner, each developer receives an assigned reviewer for his/her PRs each week. Those roles are updated for each sprint, in order for every developer to get varied feedback on their work.
+
+### Who reviews whom?
+
+| Reviewer | Developer |
+|--|--|
+| Alex Estella | Patrick McDaniel |
+| Felix Burchardt | Maksim Romanov |
+| Kaio Freitas Pereira Nascimento | Timothee Guitard |
+| Maksim Romanov | Timothy Byron-exarcos |
+| Patrick McDaniel | Kaio Freitas Pereira Nascimento |
+| Timothee Guitard | Felix Burchardt |
+| Timothy Byron-exarcos | Alex Estella |
+> updated the 30.10.2026 for Sprint 4
