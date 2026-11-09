@@ -11,7 +11,7 @@ Pull Requests should be used for discussions concerning the implementation and r
 | Day | Time |
 |---|---|
 | Monday | 11:00 |
-| Thursday | 12:30 |
+| Wednesday | 12:00 |
 
 Each stand-up lasts approximately 15 minutes and should remain focused on progress, upcoming work, and blockers.
 
