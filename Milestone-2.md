@@ -13,6 +13,11 @@ Our Figma file holds the wireframes, the mockup and the user flow between screen
 [Figma](<link to the Figma version>) **< ADD HERE**
 
 ## Architecture
+<p align="center">
+  <img src="https://github.com/cs311-artista/artista/raw/main/resources/architecture_v2.png" alt="Artista architecture diagram" width="700">
+</p>
+
+The reasoning behind the design is on the [Application Architectural Design](https://github.com/cs311-artista/artista/wiki/Application-Architectural-Design) page.
 
 ## APK build
 
