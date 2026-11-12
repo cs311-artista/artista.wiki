@@ -10,7 +10,7 @@ This page gathers the M2 deliverables that are documented in the wiki. The rest 
 
 Our Figma file holds the wireframes, the mockup and the user flow between screens.
 
-[Figma](<link to the Figma version>) **< ADD HERE**
+[Figma](https://www.figma.com/design/bWOzOmsTogIEHeVW9lQqUA/Artista-M2?t=tp1uykrXFHrTtBkc-1) **< ADD HERE**
 
 ## Architecture
 <p align="center">
