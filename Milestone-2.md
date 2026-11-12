@@ -24,7 +24,7 @@ The reasoning behind the design is on the [Application Architectural Design](htt
 
 The M1 APK was built by this workflow run :
 
-[artista-xx.apk](<link to the GitHub Actions run>) **< LINK APK BUILD HERE**
+[artista-87.apk](https://github.com/cs311-artista/artista/releases/tag/build-87)
 
 ## Scrum documents
 
