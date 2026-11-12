@@ -22,9 +22,7 @@ The reasoning behind the design is on the [Application Architectural Design](htt
 
 ## APK build
 
-The M1 APK was built by this workflow run :
-
-[artista-87.apk](https://github.com/cs311-artista/artista/releases/tag/build-87)
+The M2 APK was built by this workflow run : [artista-87.apk](https://github.com/cs311-artista/artista/releases/tag/build-87)
 
 ## Scrum documents
 
