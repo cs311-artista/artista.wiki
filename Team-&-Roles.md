@@ -29,6 +29,9 @@ Sprint 4 | Maksim Romanov | Patrick McDaniel
 Sprint 5 | Timothy Byron-exarcos | Alex Estella
 Sprint 6 | Kaio Freitas Pereira Nascimento | Maksim Romanov
 Sprint 7 | Timothée Guitard | Timothy Byron-exarcos
+Sprint 8 | Felix Burchardt | Kaio Freitas Pereira Nascimento
+Sprint 9 | Patrick McDaniel| Timothee Guitard
+Sprint 10 | Alex Estella | Felix Burchardt
 
 The role assignments should be updated at the beginning of each Sprint.
 
