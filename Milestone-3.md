@@ -1,0 +1,29 @@
+# Milestone 3 Deliverables
+
+This page gathers the M3 deliverables that are documented in the wiki. The rest is in the [repository](https://github.com/cs311-artista/artista).
+
+- [Design](#design): wireframes, mockup and user flow
+- [Architecture](#architecture): architecture diagram
+- [APK build](#apk-build): workflow run that built the APK
+
+## Design
+
+Our Figma file holds the wireframes, the mockup and the user flow between screens.
+
+[Figma](<link to figma V2>) <- **Link FIGMA V2 snapshot here**
+## Architecture
+<p align="center">
+  <img src="https://github.com/cs311-artista/artista/raw/main/resources/architecture_v3.png" alt="Artista architecture diagram" width="700">
+</p>
+
+The current state of the _Artista_ application does not implement this architecture perfectly. The diagram, and thought process behind it, represents the architectural goal towards which the app is heading. (i.e. The diagram is ahead of development)
+
+The reasoning behind the design is on the [Application Architectural Design](https://github.com/cs311-artista/artista/wiki/Application-Architectural-Design) page.
+
+## APK build
+
+The M3 APK was built by this workflow run : [<APK name>](<APK link>) <- **Link APK for M3 here**
+
+## Scrum documents
+
+Stand-up reports, sprint retrospectives and individual retrospectives are on [Steve](https://steve.dslab.org).
