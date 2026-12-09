@@ -7,6 +7,7 @@ important information shared by the project team.
 
 ## Contents
 
+- [Contributing](https://github.com/cs311-artista/artista/wiki/Contribution)
 - [Team & Roles](https://github.com/cs311-artista/artista/wiki/Team-&-Roles)
 - [Development Process](https://github.com/cs311-artista/artista/wiki/Development-Process)
 - [Communication](https://github.com/cs311-artista/artista/wiki/Communication)
