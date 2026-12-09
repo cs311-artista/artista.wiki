@@ -23,6 +23,7 @@ The *Artista* application itself needs to handle multiple remote features:
 * **The user-data storage** - As Artista is supposed to be able to create between-device consistency for users, a database for User-information is needed.
 * **The user authentication** - Having multiple users with persistent profiles requires being able to authenticate users before fetching their data.
 * **The routing service** - The users location being the key feature of the application in conjunction with the location of artworks around the user, this service provides path-finding to the user, in order to find an artwork near himself.
+* **The geocoder** - A service providing the possibility to resolve a coordinate-based location into an address for user-facing displaying of location information.
 
 All of those aspects require different interfaces through which to communicate. The diagram bellow tries to illustrate in a simple manner, how the main modules of the app interact with each other and the outside world.
 
