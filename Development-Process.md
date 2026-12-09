@@ -78,7 +78,7 @@ Commits should be meaningful, focused, and reasonably small. Avoid commits that 
 
 ## Pull Requests
 
-A Pull Request should contain a focused and reasonably self-contained change.
+A Pull Request should contain a focused and reasonably self-contained change. Changes bigger than 1000 loc are difficult to review and should be avoided. If a feature does not fit inside a single < 1000 loc diff, a merge stack can be considered. For this, build multiple branches for a single feature which branch off each-other and get merged into their parent.
 
 The developer should:
 
