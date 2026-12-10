@@ -27,4 +27,4 @@ The *Artista* application itself needs to handle multiple remote features:
 
 All of those aspects require different interfaces through which to communicate. The diagram bellow tries to illustrate in a simple manner, how the main modules of the app interact with each other and the outside world.
 
-<img src="https://github.com/cs311-artista/artista/raw/main/resources/architecture_v3.png" alt="Artista architecture diagram" width="1200">
+<img src="https://github.com/cs311-artista/artista/raw/main/resources/architecture_v3.png?v=2" alt="Artista architecture diagram" width="1200">
