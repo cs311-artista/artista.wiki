@@ -1,5 +1,7 @@
 # Development Process
 
+> The step-by-step rules for setting up the project, coding, testing, committing and opening a PR are on the [Contribution](https://github.com/cs311-artista/artista/wiki/Contribution) page. This page describes the team process around them.
+
 ## General Workflow
 
 Development work is organized around GitHub Issues and the Scrum Board.
@@ -25,8 +27,7 @@ Format:
 
 - `<type>` uses the same types as our commit messages (see below), e.g. `feat`, `fix`, `refactor`, `test`, `docs`, `ci`, `chore`.
 - `<short-description>` is brief, lowercase, and hyphen-separated.
-- Everything is separated by hyphens (no slashes).
-- The related issue is linked in the Pull Request and in commit footers (`Refs #12`), not in the branch name.
+- The related issue is linked in the Pull Request, not in the branch name.
 
 Examples:
 ```
@@ -71,14 +72,14 @@ The team follows the [Conventional Commits](https://www.conventionalcommits.org/
 - Keep the first line at 72 characters or fewer.
 - The scope is optional and names the affected area, e.g. `feat(auth): ...`.
 - Use the body to explain why the change was made when it isn't obvious.
-- Reference the issue in the footer: `Refs #12` or `Closes #12`.
+- The issue is linked from the Pull Request. A `Refs #12` footer in a commit is allowed but not required.
 - Mark breaking changes with `!` after the type/scope (`feat(api)!: ...`) and a `BREAKING CHANGE:` footer.
 
 Commits should be meaningful, focused, and reasonably small. Avoid commits that mix unrelated changes. Push regularly rather than waiting until the end of a Sprint.
 
 ## Pull Requests
 
-A Pull Request should contain a focused and reasonably self-contained change. Changes bigger than 1000 loc are difficult to review and should be avoided. If a feature does not fit inside a single < 1000 loc diff, a merge stack can be considered. For this, build multiple branches for a single feature which branch off each-other and get merged into their parent.
+A Pull Request should contain a focused and reasonably self-contained change. Aim for fewer than 500 added lines, tests included. Above 1000 lines, agree with your reviewer first or split the feature into a merge stack. For this, build multiple branches for a single feature which branch off each-other and get merged into their parent.
 
 The developer should:
 
@@ -103,9 +104,7 @@ The Scrum Master is responsible for ensuring that assigned reviews happen in a t
 
 ## Testing and TDD
 
-The team follows a Test-Driven Development (TDD) approach.
-
-Tests should be written before implementing the corresponding functionality whenever applicable.
+Tests are required for all new code. Test-Driven Development (TDD), writing the tests before the implementation, is encouraged but not mandatory.
 
 Each team member is responsible for writing the tests associated with their own work.
 
