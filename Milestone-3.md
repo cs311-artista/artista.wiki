@@ -13,7 +13,7 @@ Our Figma file holds the wireframes, the mockup and the user flow between screen
 [Figma](<link to figma V2>) <- **Link FIGMA V2 snapshot here**
 ## Architecture
 <p align="center">
-  <img src="https://github.com/cs311-artista/artista/raw/main/resources/architecture_v3.png" alt="Artista architecture diagram" width="700">
+  <img src="https://github.com/cs311-artista/artista/raw/main/resources/architecture_v3.png" alt="Artista architecture diagram" width="1200">
 </p>
 
 The current state of the _Artista_ application does not implement this architecture perfectly. The diagram, and thought process behind it, represents the architectural goal towards which the app is heading. (i.e. The diagram is ahead of development)
