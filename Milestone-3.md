@@ -10,7 +10,7 @@ This page gathers the M3 deliverables that are documented in the wiki. The rest 
 
 Our Figma file holds the wireframes, the mockup and the user flow between screens.
 
-[Figma](<link to figma V2>) <- **Link FIGMA V2 snapshot here**
+[Figma](https://www.figma.com/design/69TrZc14dZLJoPZDKm5sk6/Artista-M3?node-id=846-852&p=f&t=K1XdFv0XeqqDkEf1-0)
 ## Architecture
 <p align="center">
   <img src="https://github.com/cs311-artista/artista/raw/main/resources/architecture_v3.png?v=2" alt="Artista architecture diagram" width="1200">
