@@ -43,11 +43,11 @@ In order to make sure that reviews are done in a timely manner, each developer r
 
 | Reviewer | Developer |
 |--|--|
-| Alex Estella | Patrick McDaniel |
-| Felix Burchardt | Maksim Romanov |
-| Kaio Freitas Pereira Nascimento | Timothee Guitard |
+| Alex Estella | Maksim Romanov |
+| Felix Burchardt | Alex Estella |
+| Kaio Freitas Pereira Nascimento | Felix Burchardt |
 | Maksim Romanov | Timothy Byron-exarcos |
-| Patrick McDaniel | Kaio Freitas Pereira Nascimento |
-| Timothee Guitard | Felix Burchardt |
-| Timothy Byron-exarcos | Alex Estella |
-> updated the 30.10.2026 for Sprint 4
+| Patrick McDaniel | Timothee Guitard |
+| Timothee Guitard | Kaio Freitas Pereira Nascimento |
+| Timothy Byron-exarcos | Patrick McDaniel |
+> updated the 10.12.2026 for Sprint 9
