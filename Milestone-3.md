@@ -24,6 +24,8 @@ The reasoning behind the design is on the [Application Architectural Design](htt
 
 The M3 APK is downloadable here : [artista-179.apk](https://github.com/cs311-artista/artista/releases/download/build-179/artista-179.apk)
 
+The final version used for the BOTA is downloadable here : [artista-181.apk](https://github.com/cs311-artista/artista/releases/download/build-181/artista-181.apk)
+
 ## Scrum documents
 
 Stand-up reports, sprint retrospectives and individual retrospectives are on [Steve](https://steve.dslab.org).
